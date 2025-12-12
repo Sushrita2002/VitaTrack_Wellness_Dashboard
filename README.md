@@ -28,8 +28,7 @@ Implemented KPIs, slicers, and drill-down analysis to uncover relationships betw
 - Data Analysis  
 - Data Transformation  
 
-## Dashboard Screenshot
-![Dashboard Screenshot](Images/dashboard_screenshot.png)
+
 
 ## File Structure
 - `PowerBI_Dashboard.pbix` – Power BI project file  
