@@ -31,7 +31,6 @@ Implemented KPIs, slicers, and drill-down analysis to uncover relationships betw
 
 
 ## File Structure
-- `PowerBI_Dashboard.pbix` – Power BI project file  
-- `Data/` – Contains datasets  
-- `Images/` – Dashboard screenshots  
-- `Documentation/` – Additional reports (optional)
+- `PowerBI_Dashboard.pbix` – Power BI dashboard file  
+- `README.md` – Project documentation  
+
